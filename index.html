@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The case for IRS Sans</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25 7H7v18h18' fill='none' stroke='%23d9002b' stroke-width='5'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Concept typefaces for IRS notices, tested against Helvetica after simulated photocopies, faxes and phone photos. Not official IRS fonts.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The case for IRS Sans">
+<meta property="og:description" content="Concept typefaces for IRS notices, tested against Helvetica after simulated photocopies, faxes and phone photos. Not official IRS fonts.">
+<meta property="og:url" content="https://slavingia.github.io/irs-sans/">
+<meta property="og:image" content="https://slavingia.github.io/irs-sans/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"IRS Sans";src:url(fonts/IRSSans-Variable.woff2) format("woff2");font-weight:300 800;font-display:block}
+@font-face{font-family:"IRS Sans";src:url(fonts/IRSSans-Italic-Variable.woff2) format("woff2");font-weight:300 800;font-style:italic;font-display:block}
+@font-face{font-family:"IRS Sans 0.1";src:url(fonts/IRSSans-0.1-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IRS Serif";src:url(fonts/IRSSerif-Variable.woff2) format("woff2");font-weight:300 800;font-display:block}
+@font-face{font-family:"IRS Serif";src:url(fonts/IRSSerif-Italic-Variable.woff2) format("woff2");font-weight:300 800;font-style:italic;font-display:block}
+:root{color-scheme:light dark;--paper:light-dark(#fff,#151413);--ink:light-dark(#141312,#f3efe9);--soft:light-dark(#55514b,#b8b1a6);--red:light-dark(#d9002b,#ff4a60);--stone:light-dark(#cfccc5,#34322e);--field:light-dark(#b30b27,#8e0c22);--line:light-dark(#14131226,#f3efe92e);
+--sans:"IRS Sans",system-ui,sans-serif;--serif:"IRS Serif",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 var(--sans);overflow-x:clip}
+section,header{padding:clamp(36px,6vw,84px) max(16px,calc(50vw - 590px))}h3{text-wrap:balance}
+h1,h2{font:600 clamp(31px,5.4vw,56px)/1.08 var(--serif);margin:0 0 .5em;text-wrap:balance;max-width:20ch}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit;text-underline-offset:.18em}small{font-size:14px;color:var(--soft);display:block;line-height:1.45}
+button,input,textarea{font:inherit;color:inherit;border-radius:5px}button{min-height:44px;padding:8px 14px;background:none;border:1.5px solid var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.two{display:grid;gap:clamp(24px,4vw,64px)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat;margin:0}
+input[type=range]{border-radius:0}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;background:var(--red);border:0;border-radius:50%}input[type=range]::-moz-range-thumb{width:26px;height:26px;background:var(--red);border:0;border-radius:50%}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top0{display:flex;justify-content:space-between;align-items:start;gap:12px;font-size:15px;font-weight:600;padding-block:14px 0}.top0 a{padding-block:6px;white-space:nowrap}.top0 span{padding-block:6px}.top0 i{display:block;font-style:normal;font-weight:400}
+.case{padding-top:clamp(22px,4vw,48px)}.case h1{max-width:17ch}.case .lead{font:400 clamp(20px,2.5vw,26px)/1.42 var(--serif);max-width:34em}
+.tiles{display:grid;gap:22px;margin:28px 0 18px}@media(min-width:820px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}}
+.tile{border-top:3px solid var(--red);padding-top:12px}.tile h3{font:600 19px/1.25 var(--sans);margin:0 0 12px}
+.pair{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:8px 10px;align-items:center;font-variant-numeric:tabular-nums}
+.pair i{display:block;height:30px;background:var(--ink);color:var(--paper);border-radius:0 5px 5px 0;font-style:normal;font-weight:700;line-height:30px;text-align:right;padding-right:7px;min-width:3.2em;white-space:nowrap}.pair i.us{background:var(--red);color:light-dark(#fff,#151413)}
+.tile p{font-size:15px;line-height:1.45;color:var(--soft);margin:12px 0 0}
+.also{display:grid;gap:10px 34px;margin:0 0 14px;padding:0;list-style:none}@media(min-width:820px){.also{grid-template-columns:repeat(3,minmax(0,1fr))}}.also li{border-top:1px solid var(--line);padding-top:10px}.also b{display:block}
+</style>
+<header class="top0"><span>IRS Sans + IRS Serif<i>A concept. Not official IRS fonts.</i></span><a href="#files">Get the fonts</a></header>
+<section class="case" id="case">
+<h1>Damage a notice and 43% of its dollar amounts come back wrong in Helvetica. In IRS Sans, 9.4%.</h1>
+<p class="lead">Same words, same size, same amount of paper. On pages the fonts had never seen, two reading programs misread 4.6 times fewer dollar amounts when the notice was set in IRS Sans, and 3 times fewer numbers on sheets of small type. They lost 34% fewer of the notice's words. These are stress tests, with rough damage and small type, made to find where a font breaks. The result is enough to ask for a pilot with real taxpayers. It doesn't yet show that people read it better.</p>
+<div class="tiles">
+<div class="tile"><h3>Dollar amounts misread on the notice</h3><div class="pair"><span>Helvetica</span><i style="width:100.0%">43%</i><span>IRS Sans</span><i class="us" style="width:21.8%">9.4%</i></div><p>540 dollar amounts per font: the sample notice with 10 made-up bills, at the sizes it is printed, each damaged 6 ways. Misread means not exact, commas and point included.</p></div>
+<div class="tile"><h3>Numbers misread in small type</h3><div class="pair"><span>Helvetica</span><i style="width:100.0%">43%</i><span>IRS Sans</span><i class="us" style="width:33.1%">14%</i></div><p>2,688 dollar amounts and ID numbers per font, in lists set at 5 to 8.5 point. A number is misread if any character in it comes back wrong.</p></div>
+<div class="tile"><h3>Words lost on the notice</h3><div class="pair"><span>Helvetica</span><i style="width:100.0%">20%</i><span>IRS Sans</span><i class="us" style="width:65.7%">13%</i></div><p>6,300 words per font on the same notices. A word is lost if it doesn't come back whole. On the sheets of small type the gap is wider, 32% against 14%.</p></div>
+</div>
+<ul class="also">
+<li><b>No extra paper</b>The same text at the same size runs the same length in IRS Sans, and the sample notice ends at the same place on the page.</li>
+<li><b>Two readers, three kinds of damage</b>Tesseract and PP-OCR, built by different teams. Bad photocopies, a fax and a phone photo.</li>
+<li><b>Fresh pages</b>The letters were changed on one set of pages. Every number here comes from a second set, run once after the fonts were frozen.</li>
+</ul>
+<style>
+.fb{border:1.5px solid var(--red);border-radius:8px;padding:16px 18px 6px;margin:0 0 18px;max-width:760px}.fb h2{font:600 21px/1.25 var(--sans);margin:0 0 10px;max-width:none}.fb ol{margin:0;padding-left:1.25em}.fb li{margin:0 0 .55em}
+</style>
+<div class="fb" id="feedback"><h2>Feedback wanted</h2><ol>
+<li><b>Is the damage realistic?</b> If you run a copier, a fax line or a scanner you trust, these same pages can go through it.</li>
+<li><b>Which notice would you pilot first,</b> and what would you count?</li>
+<li><b>What would block it?</b> The Helvetica rule in the manual, the system that composes notices, print contracts, an accessibility review.</li>
+<li><b>Does it read as friendlier,</b> or only as bolder?</li>
+</ol></div>
+<small>These are computer reading programs working on simulated damage. No person has been tested yet. The fonts and the tests were made with Claude, an AI model. <a href="#limits">What this can't tell you</a> is further down, and it matters.</small>
+</section>
+
+<style>
+.desk{background:var(--stone)}.shots{background:#fff;max-width:480px;margin:18px auto 12px;padding:10px 10px 4px;border-radius:6px;box-shadow:0 1px 2px #0003,0 14px 30px #0002}.shots img{display:block;width:100%;height:auto;margin-bottom:6px}.shots .samp{display:block;font:600 13px/1.3 var(--sans);color:#c8102e;margin:0 0 4px 2px}
+#cap,.whole{max-width:480px;margin:0 auto 18px}#cap{font-size:15px;min-height:3em}.whole summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.whole img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 1px 2px #0003}
+</style>
+<section class="desk" id="notice"><h2>The same notice, before and after</h2>
+<p>This is page 1 of the IRS's <a href="https://www.irs.gov/pub/notices/cp14_english.pdf">sample CP14</a>, the bill it sends when you owe, rebuilt with its made-up taxpayer. No word changes and nothing is resized. Only the fonts do. In all three the text ends at the same place on the page. One paragraph takes a third line in IRS Sans.</p>
+<div class="row" id="modes"><button data-m="before" aria-pressed="true">Before</button><button data-m="serif" aria-pressed="false">Serif + sans</button><button data-m="sans" aria-pressed="false">All sans</button></div>
+<div class="row" id="dmg" style="margin-top:8px"><button data-d="" aria-pressed="true">Clean</button><button data-d="-copy" aria-pressed="false">Bad copy</button><button data-d="-fax" aria-pressed="false">Fax</button><button data-d="-phone" aria-pressed="false">Phone photo</button></div>
+<div class="shots" id="shots" role="img" aria-label="Three pieces of the sample notice: the headline, the billing summary and the first steps"><b class="samp">Sample. Not a real notice.</b><img id="s-head" src="notice/before-head.png" width="1200" height="516" alt=""><img id="s-bill" src="notice/before-bill.png" width="1200" height="798" alt=""><img id="s-todo" src="notice/before-todo.png" width="1200" height="372" alt=""></div>
+<p id="cap" aria-live="polite">Before: a Helvetica stand-in. Helvetica is the IRS's primary typeface today.</p>
+<details class="whole"><summary>See the whole page</summary><img id="s-page" loading="lazy" src="notice/before-page.png" width="1224" height="1584" alt="The whole first page of the sample notice"></details>
+<p>Is the serif easier to read? A <a href="https://link.springer.com/chapter/10.1007/978-3-030-90984-0_16">review of the research</a> found no difference between serif and sans, on paper or on screens. These tests agree. IRS Serif and IRS Sans came out level, 15% and 14% of words lost, so the serif is a choice of tone.</p></section>
+
+<style>
+.proof{background:light-dark(#f1efeb,#1d1b19)}.proof .scroll{overflow-x:auto;margin:0 0 10px;max-width:860px}.proof small{max-width:860px}
+.tally{width:100%;border-collapse:collapse;margin:0;font-size:16px;font-variant-numeric:tabular-nums}.tally td,.tally th{padding:8px 0 8px 14px;border-bottom:1px solid var(--line);text-align:right;font-weight:400;white-space:nowrap}.tally th:first-child,.tally td:first-child{text-align:left;padding-left:0;white-space:normal;min-width:9.5em}
+.tally thead th{font-weight:600;font-size:14px;line-height:1.25;vertical-align:bottom;white-space:normal}.tally tr.us td{font-weight:700}.tally tr.us td:first-child{color:var(--red)}.tally tr.grp th{font-weight:600;font-size:14px;color:var(--soft);padding-top:18px;border-bottom:1.5px solid var(--red);text-align:left}
+.proof h3{font:600 21px/1.25 var(--sans);margin:34px 0 6px}.proof details{margin:14px 0 0}.proof summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.how{display:grid;gap:8px 34px;padding:0;margin:18px 0 0;list-style:none;counter-reset:s}@media(min-width:820px){.how{grid-template-columns:repeat(4,minmax(0,1fr))}}.how li{border-top:1.5px solid var(--red);padding-top:10px;counter-increment:s}.how li::before{content:counter(s);display:block;font:700 26px/1 var(--sans);color:var(--red);margin-bottom:6px}
+</style>
+<section class="proof" id="proof"><h2>What was tested, and what came out</h2>
+<p>Every font got the same text at the same point size and then the same damage. The steps are in order.</p>
+<ol class="how">
+<li><b>Print.</b> Lists of dollar amounts and ID numbers, and plain sentences in the style of a notice, at 5 to 10 point. Small on purpose, because that is where type fails.</li>
+<li><b>Damage.</b> Three bad photocopies (dark, blurred and pale), a fax at standard and at fine resolution, and a phone photo with soft focus, uneven light and heavy compression.</li>
+<li><b>Read.</b> Two reading programs from different makers, <a href="https://github.com/tesseract-ocr/tesseract">Tesseract</a> and <a href="https://github.com/PaddlePaddle/PaddleOCR">PP-OCR</a>. Every font faces the same two.</li>
+<li><b>Count.</b> A number is misread if any character in it is wrong. A word is lost if it doesn't come back whole. The two readers are averaged.</li>
+</ol>
+<h3>Lists of numbers and plain sentences</h3>
+<div class="scroll"><table class="tally"><thead><tr><th>Font</th><th>Numbers misread</th><th>Words lost</th><th>Line length</th></tr></thead><tbody><tr class="grp"><th colspan="4">New</th></tr><tr class="us"><td>IRS Sans</td><td>14%</td><td>14%</td><td>same</td></tr><tr class="us"><td>IRS Serif</td><td>14%</td><td>15%</td><td>-0.6%</td></tr><tr class="grp"><th colspan="4">Helvetica and Times, and the look-alikes most offices have</th></tr><tr><td>Helvetica*</td><td>43%</td><td>32%</td><td>same</td></tr><tr><td>Arial*</td><td>46%</td><td>35%</td><td>+0.3%</td></tr><tr><td>Times*</td><td>78%</td><td>57%</td><td>-9.8%</td></tr><tr><td>Times New Roman*</td><td>65%</td><td>48%</td><td>-9.3%</td></tr><tr class="grp"><th colspan="4">Free fonts it could pick instead</th></tr><tr><td>Public Sans</td><td>40%</td><td>22%</td><td>+3.5%</td></tr><tr><td>Atkinson Hyperlegible</td><td>65%</td><td>31%</td><td>-1.2%</td></tr><tr><td>DejaVu Sans</td><td>33%</td><td>19%</td><td>+14.4%</td></tr><tr><td>Inter</td><td>34%</td><td>21%</td><td>+6.5%</td></tr><tr><td>Noto Sans</td><td>38%</td><td>21%</td><td>+6.2%</td></tr><tr><td>Source Sans 3</td><td>50%</td><td>31%</td><td>-6.6%</td></tr><tr><td>Source Serif 4</td><td>49%</td><td>25%</td><td>+6.4%</td></tr><tr><td>DejaVu Serif</td><td>47%</td><td>25%</td><td>+15.8%</td></tr><tr class="grp"><th colspan="4">Checks on the result</th></tr><tr><td>Public Sans Medium</td><td>30%</td><td>13%</td><td>+4.2%</td></tr><tr><td>Public Sans Medium, shrunk to Helvetica's width (96% size)</td><td>32%</td><td>16%</td><td>same</td></tr><tr><td>IRS Serif, shrunk to Times New Roman's width (91% size)</td><td>17%</td><td>20%</td><td>-9.3%</td></tr><tr><td>IRS Sans, version 0.1</td><td>29%</td><td>25%</td><td>-0.3%</td></tr><tr><td>IRS Serif, version 0.1</td><td>37%</td><td>28%</td><td>+1.6%</td></tr></tbody></table></div>
+<small>2,688 numbers and 6,435 words per font, 6 pages for each of 20 settings. Line length is against Helvetica at the same point size. * Free fonts built to the same widths stood in for the commercial ones: TeX Gyre Heros for Helvetica, Liberation Sans for Arial, TeX Gyre Termes for Times and Liberation Serif for Times New Roman. Reader by reader, IRS Sans misread 3.3 and 2.8 times fewer numbers than Helvetica and lost 3.1 and 1.9 times fewer words. It came out ahead of Helvetica in all 38 separate comparisons, one for each setting with each reader. How hard each setting is was fixed beforehand, using Helvetica alone.</small>
+<h3>The whole notice</h3>
+<div class="scroll"><table class="tally"><thead><tr><th>Set in</th><th>Amounts misread</th><th>Wrong digit</th><th>Words lost</th></tr></thead><tbody><tr><td>Helvetica*, as now</td><td>43%</td><td>15%</td><td>20%</td></tr><tr class="us"><td>IRS Sans</td><td>9.4%</td><td>7.2%</td><td>13%</td></tr><tr class="us"><td>IRS Serif for words, IRS Sans for numbers</td><td>9.9%</td><td>7.8%</td><td>15%</td></tr><tr><td>Arial*</td><td>43%</td><td>15%</td><td>23%</td></tr><tr><td>Times* for words, Helvetica* for numbers</td><td>41%</td><td>16%</td><td>34%</td></tr><tr><td>Times*</td><td>65%</td><td>52%</td><td>46%</td></tr><tr><td>Public Sans</td><td>38%</td><td>11%</td><td>18%</td></tr><tr><td>Public Sans Medium</td><td>34%</td><td>11%</td><td>14%</td></tr><tr><td>Atkinson Hyperlegible</td><td>53%</td><td>38%</td><td>22%</td></tr></tbody></table></div>
+<small>540 dollar amounts and 6,300 words per setting: 10 made-up bills on the sample notice, each damaged 6 ways and read line by line by both readers. &ldquo;Wrong digit&rdquo; forgives a lost comma or point and asks only for the digits. Reader by reader, IRS Sans misread 3.3 and 6.9 times fewer amounts than Helvetica. * Stand-ins, as above. IRS Sans came out ahead of Helvetica in 32 of 36 comparisons and tied one at zero. The other 3 are one setting, phone photos read by Tesseract, where it lost 12% of words against 7.1%. A later check on other pages traced that to the test itself, which framed each grey photo crop in white. With a grey frame IRS Sans lost 0.7% of words against 1.0%. The table keeps the first run.</small>
+<details><summary>Each reader and each kind of damage</summary>
+<div class="scroll"><table class="tally"><thead><tr><th>IRS Sans against Helvetica</th><th>Numbers misread, reader 1</th><th>reader 2</th><th>Words lost, reader 1</th><th>reader 2</th></tr></thead><tbody><tr><td>Dark photocopy</td><td>22% &rarr; 15%</td><td>27% &rarr; 3.0%</td><td>8.2% &rarr; 6.4%</td><td>44% &rarr; 20%</td></tr><tr><td>Blurred photocopy</td><td>89% &rarr; 26%</td><td>74% &rarr; 23%</td><td>51% &rarr; 27%</td><td>87% &rarr; 67%</td></tr><tr><td>Pale photocopy</td><td>89% &rarr; 20%</td><td>76% &rarr; 24%</td><td>46% &rarr; 11%</td><td>76% &rarr; 28%</td></tr><tr><td>Fax, standard</td><td>26% &rarr; 15%</td><td>34% &rarr; 12%</td><td>10% &rarr; 5.8%</td><td>24% &rarr; 11%</td></tr><tr><td>Fax, fine</td><td>20% &rarr; 9.2%</td><td>32% &rarr; 5.4%</td><td>2.5% &rarr; 1.6%</td><td>20% &rarr; 14%</td></tr><tr><td>Phone photo</td><td>35% &rarr; 1.8%</td><td>37% &rarr; 25%</td><td>42% &rarr; 5.5%</td><td>9.7% &rarr; 2.6%</td></tr></tbody></table></div>
+<small>Helvetica first, then IRS Sans. Reader 1 is Tesseract and reader 2 is PP-OCR. The gain is not even: the blurred photocopy still costs IRS Sans 67% of its words with reader 2.</small></details>
+<details><summary>Letter-and-number codes, where nothing wins</summary>
+<div class="scroll"><table class="tally"><thead><tr><th>Font</th><th>Real identifiers misread</th><th>Lookalike strings, characters wrong</th></tr></thead><tbody><tr class="us"><td>IRS Sans</td><td>21%</td><td>33%</td></tr><tr class="us"><td>IRS Serif</td><td>18%</td><td>30%</td></tr><tr><td>Helvetica*</td><td>41%</td><td>31%</td></tr><tr><td>Arial*</td><td>45%</td><td>35%</td></tr><tr><td>Times New Roman*</td><td>68%</td><td>88%</td></tr><tr><td>Public Sans</td><td>39%</td><td>38%</td></tr><tr><td>Public Sans Medium</td><td>25%</td><td>34%</td></tr><tr><td>Atkinson Hyperlegible</td><td>59%</td><td>41%</td></tr></tbody></table></div>
+<small>1,074 real identifiers (CP14, Form 1040-X, an EIN, a ZIP code) and 2,352 characters of made-up strings built only from lookalikes such as 0, O, 5, S, 8 and B. On the lookalike strings IRS Sans does no better than Helvetica, 33% of characters wrong against 31%. With nothing but lookalikes to go on, both readers mostly guess.</small></details>
+</section>
+
+<style>
+.copier{background:light-dark(#f1efeb,#1d1b19)}.sheet{background:#fff;color:#141312;padding:14px 14px 18px;border:1px solid var(--line)}.sheet div+div{border-top:1.5px solid #d9002b;margin-top:12px;padding-top:12px}.sheet b{font-size:15px;font-weight:600}.sheet canvas{display:block;width:100%;height:auto}
+.watch{padding-left:1.1em;margin:0 0 14px}.watch li{margin:0 0 .6em}
+.bars{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:center;margin:0 0 14px}.bars i{display:block;height:26px;border-radius:0 5px 5px 0;background:var(--ink);font-style:normal;color:var(--paper);text-align:right;padding-right:7px;font-weight:600;line-height:26px}.bars i.us{background:var(--red);color:light-dark(#fff,#151413)}
+</style>
+<section class="copier">
+<h2>That's what a bad copy does to Helvetica</h2>
+<div class="two" style="align-items:start"><div><p>Helvetica is the IRS's <a href="https://www.irs.gov/node/26726">primary typeface</a> today. Put it and IRS Sans through the same copier and keep pressing.</p>
+<div class="sheet"><div><b id="helv">Helvetica</b><canvas id="c0" role="img" aria-label="An amount set in Helvetica, degraded by each copy"></canvas></div><div><b>IRS Sans</b><canvas id="c1" role="img" aria-label="The same amount set in IRS Sans, degraded by the same copies"></canvas></div></div>
+<div class="row" style="margin-top:14px"><button id="copy" style="background:var(--red);border-color:var(--red);color:light-dark(#fff,#151413);font-weight:600">Copy it again</button><button id="reset">New original</button><span id="gen" aria-live="polite">Original</span></div></div>
+<div><p><b>What to watch for</b></p><ul class="watch"><li><b>The 8.</b> In Helvetica its two openings fill in.</li><li><b>The comma and the point.</b> Helvetica's are 104 thousandths of the type size across. These are 148, and the comma has a long tail.</li><li><b>The thin strokes.</b> A pale copy takes them first.</li></ul>
+<small>This copier runs in your browser and is cruder than the ones behind the numbers above. It uses your device's own Helvetica or Arial.</small></div></div>
+</section>
+
+<style>
+.lintel{background:linear-gradient(#0000 calc(100% - 2px),#0002 0) 0 0/100% 33.4%,linear-gradient(90deg,#0000 calc(100% - 2px),#0002 0) 8vw 0/46vw 33.3% repeat-x,linear-gradient(90deg,#0000 calc(100% - 2px),#0002 0) -14vw 50%/46vw 33.3% repeat-x,linear-gradient(90deg,#0000 calc(100% - 2px),#0002 0) 8vw 100%/46vw 33.3% repeat-x,var(--stone);padding-block:clamp(8px,2vw,20px) clamp(26px,4vw,52px);border-bottom:10px solid light-dark(#a9a59c,#1f1d1b)}
+.lintel blockquote{margin:clamp(20px,4vw,48px) 0 clamp(22px,3vw,40px);font:500 clamp(29px,7.7vw,82px)/1.17 var(--serif);letter-spacing:.035em;text-align:center;text-wrap:balance;color:light-dark(#6d685f,#1b1a18);text-shadow:0 1px 0 light-dark(#fffc,#ffffff40),0 -1px 1px light-dark(#0006,#000c)}
+.lintel p{margin:0 auto;text-align:center;font-size:16px;max-width:36ch}
+</style>
+<section class="lintel">
+<blockquote>TAXES ARE WHAT WE PAY FOR A CIVILIZED SOCIETY</blockquote>
+<p>Oliver Wendell Holmes, carved over the front door of IRS headquarters. The building is <a href="https://gsa.gov/node/84716">closed to the public</a>.</p>
+</section>
+
+<style>
+.why{background:var(--field);color:#fff}.why h2{max-width:17ch}.why p{font:400 clamp(20px,2.5vw,27px)/1.42 var(--serif);max-width:34em}.why p:last-child{margin:0}
+</style>
+<section class="why">
+<h2>The promise is over the door. People meet the IRS at the kitchen table.</h2>
+<p>What reaches them is paper: a form or a letter, full of boxes they're afraid to get wrong. If the promise is going to arrive at all, the letters on that paper have to carry it.</p>
+<p>So these two typefaces are for the table. IRS Serif is the voice carved over the door. IRS Sans starts with the box on the form, and opens it.</p>
+<p>They should be kind about it, too. Nobody opens an IRS envelope relaxed, so every dot is round, every corner is soft, and nothing on the page is sharper than it has to be.</p>
+</section>
+
+<style>
+.stage{border:1.5px solid var(--red);border-radius:8px;position:relative;aspect-ratio:1/1;max-height:min(70vh,560px);width:100%;display:grid}.stage svg{width:100%;height:100%;fill:var(--ink);grid-area:1/1}.stage #off{fill:var(--red)}
+.stage span{position:absolute;left:10px;top:7px;font-size:15px;color:var(--red);font-weight:600}
+.keys{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:0 0 14px;max-width:420px}.keys button{font-size:27px;line-height:1;padding:0 0 3px;min-height:54px;font-weight:600;border-color:var(--red)}.keys button[aria-pressed=true]{border-color:var(--ink)}
+.keys #shut{font-size:15px;line-height:1.1;border-color:var(--ink)}
+</style>
+<section class="two">
+<div class="stage"><span id="note">c: one side off</span><svg id="fig" viewBox="-230 -765 897 995" role="img" aria-label="A square form box with its right side taken off, which has become the letter c"><g transform="scale(1 -1)"><path id="ink" d="M414 413C369 438 323 446 246 446C171 446 133 405 133 268C133 268 133 268 133 268C133 131 171 90 246 90C323 90 369 98 414 123C424 129 437 122 437 110L437 37C437 20 427 5 411 2C364 -9 316 -13 246 -13C89 -13 0 61 0 268C0 268 0 268 0 268C0 475 89 550 246 550C316 550 364 545 411 534C427 531 437 516 437 500L437 426C437 414 424 407 414 413Z"/><g id="off"><rect x="312" y="125" width="125" height="286" transform="translate(150 0)"/></g></g></svg></div>
+<div><h2>Take a side off the box and you have a letter</h2>
+<p>Flat sides and soft corners come from the box. The blunt ends are where a side came off. Every letter and number that can stay open does.</p>
+<div class="keys" id="keys"></div>
+<p>Shut the box again and 2, 3, 5, 6 and 9 all turn into the same thing: an 8.</p></div>
+</section>
+
+<style>
+.v2 .show{font-size:clamp(34px,7.4vw,84px);line-height:1.12;font-weight:400;border-block:1.5px solid var(--red);padding:16px 0;margin:14px 0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.v2 .show.old{font-family:"IRS Sans 0.1",var(--sans)}
+.v2 ul{display:grid;gap:14px 34px;padding:0;margin:20px 0 0;list-style:none}@media(min-width:820px){.v2 ul{grid-template-columns:repeat(2,minmax(0,1fr))}}.v2 li{border-top:1px solid var(--line);padding-top:10px}.v2 li b{display:block}
+</style>
+<section class="v2" id="changed"><h2>What changed in the letters</h2>
+<p>The first version wasn't clearly better than Helvetica on a real notice. So the next round started from what the readers were getting wrong, and those shapes were redrawn. Four changes did nearly all of it, and one thing had to be protected while they were made.</p>
+<div class="row" id="ver"><button data-v="new" aria-pressed="true">Version 0.2</button><button data-v="old" aria-pressed="false">Version 0.1</button></div>
+<div class="show" id="vshow">$3,183.00 &nbsp;8,256.92<br>Failure-to-file penalty</div>
+<ul>
+<li><b>Sturdier strokes</b>Upright strokes are 11% heavier and level ones 12%. Thin strokes are the first thing a pale copy loses, and this change did more than any other.</li>
+<li><b>Taller on the line</b>Letters are drawn 3% taller at the same point size. Capitals now match Helvetica's height and lowercase is 4% taller than Helvetica's. The letters gave up a little width to pay for it, so a line is no longer than it was.</li>
+<li><b>An 8 with two round rooms</b>The old 8 was a box with a bar across it, and after a copy it read as a 6. The new one has two round rooms and a thin waist.</li>
+<li><b>A comma with a long tail, a heavy point</b>A comma that shrinks into a point turns 1,075 into 1.075. The tail is now too long for that, and both marks have 12% more room so they stop sticking to the digits.</li>
+<li><b>The gaps between letters, kept</b>Heavier strokes usually eat the gaps between letters, and then thin ones like i, l, r and t fuse with their neighbors. Each letter was narrowed instead, so the gaps stayed. A lowercase letter has 14% more room around it than in Helvetica.</li>
+<li><b>What didn't help</b>A plain l with no tail, a serif on capital I, a taller lowercase on its own, a curlier f and r. Each made no difference or made things worse, so they stayed out.</li>
+</ul>
+</section>
+
+<style>
+.sum{width:100%;border-collapse:collapse;font-size:clamp(17px,2.2vw,22px)}.sum td{padding:9px 0;border-bottom:1.5px solid var(--red)}.sum td:last-child{text-align:right;white-space:nowrap}.sum tr:last-child td{border:0}
+.pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}.pairs span{border:1.5px solid var(--red);font-size:clamp(38px,8vw,66px);line-height:1.35;text-align:center;font-weight:500;white-space:nowrap}
+.ss01{font-feature-settings:"ss01"}
+#line{width:100%;font-size:clamp(20px,3vw,30px);padding:10px 12px;border:1.5px solid var(--ink);background:none;font-feature-settings:"ss02";min-height:58px}
+</style>
+<section><h2>No more than the correct amount</h2>
+<p>That's one of your ten <a href="https://www.irs.gov/TBOR">rights as a taxpayer</a>. A number you can misread breaks it, so the numbers came first.</p>
+<div class="two" style="align-items:start;margin-top:32px">
+<div><table class="sum"><tr><td>Wages</td><td>71,111.11</td></tr><tr><td>Taxable interest</td><td>888.80</td></tr><tr><td>Capital loss</td><td>(3,000.00)</td></tr><tr id="tot" style="font-weight:800"><td>Total income</td><td>68,999.91&#8202;</td></tr></table>
+<label for="tw">Weight of the total <output id="two">800</output></label><input type="range" id="tw" min="300" max="800" value="800">
+<p>Every figure takes the same room in every weight. A 1 gets as much as an 8, and a bold total still lands under the column it adds up.</p></div>
+<div><div class="pairs" id="pairs"><span>1Il</span><span>0O</span><span>5S</span><span>8B</span><span>2Z</span><span>6G</span></div>
+<div class="row" style="margin-bottom:14px"><button id="codes" aria-pressed="false">Codes mode</button><span>Serif on the I, slash in the zero.</span></div>
+<label for="line">The boxes are in the font too. Type [ ], [x] or [12a].</label>
+<input id="line" value="[x] Single [ ] Married [1a] Wages" autocomplete="off" autocapitalize="off" spellcheck="false" style="margin-top:8px"></div>
+</div></section>
+
+<style>
+.verdict .cols{display:grid;gap:30px}@media(min-width:900px){.verdict .cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.verdict h3{font:600 21px/1.25 var(--sans);margin:0 0 12px;padding-top:12px;border-top:1.5px solid var(--red)}.verdict ul{padding-left:1.1em;margin:0}.verdict li{margin:0 0 .65em}
+</style>
+<section class="verdict" id="limits"><h2>Worth replacing Helvetica? Worth a pilot now.</h2>
+<div class="cols">
+<div><h3>What it costs</h3><ul><li><b>Paper: none.</b> At the same size IRS Sans runs the same length as Helvetica and IRS Serif runs 0.6% shorter. Line spacing left to the font matches Arial's.</li><li><b>Toner: about 9% more.</b> The sample notice lays down 9% more black in IRS Sans than in Helvetica, because the strokes are heavier.</li><li><b>Templates: all of them.</b> Every notice would need its font swapped and its line breaks checked. Matching Helvetica's widths keeps most lines where they are, but not all of them.</li><li><b>The rulebook.</b> The <a href="https://www.irs.gov/node/26726">Internal Revenue Manual</a> names Helvetica as the primary typeface and says not to use fonts that look similar to it. A pilot needs a waiver. A switch needs the rule changed.</li><li><b>The fonts: no fee, no license yet.</b> Nobody has chosen the terms these would be released under.</li></ul></div>
+<div><h3>What this can't tell you</h3><ul><li><b>Whether people read it better.</b> Two programs reading simulated damage stand in for a tired person reading a real copy. No person has been tested.</li><li><b>How much is just weight.</b> For words, nearly all of it. Public Sans Medium, a heavier weight of a font the IRS <a href="https://www.irs.gov/node/26726">already allows on its website</a>, lost 13% of words against 14% for IRS Sans. It runs 4.2% longer, and shrunk to Helvetica's width it lost 16%. For numbers the drawing matters more: it misread 30% against 14%.</li><li><b>Whether a third reader agrees.</b> The letters were tuned against these two programs and this kind of damage, on different pages. A different reader, or a real copier, could be less kind.</li><li><b>Whether it's friendlier.</b> Round dots and soft corners are a bet on how a page feels. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9996753/">Studies of round type</a> point that way but don't settle it.</li><li><b>Whether it's finished.</b> It isn't. This is version 0.2, drawn and spaced in days by Claude, an AI model. The italics are sloped, not drawn.</li></ul></div>
+<div><h3>What to ask for</h3><ul><li><b>One day in a mail room.</b> Run these same pages through a real copier and a real fax machine. That replaces the simulation with the thing itself.</li><li><b>One notice, mailed three ways.</b> Send the CP14 in Helvetica, in IRS Sans and in Public Sans Medium. Count phone calls, on-time payments and payment stubs that can't be read.</li><li><b>A type designer.</b> Before anything is mailed, someone who draws type for a living should go over every letter.</li><li><b>A decision on the license.</b> If the pilot works, the fonts need terms that let every agency and printer use them.</li></ul></div>
+</div></section>
+
+<style>
+#try{width:100%;border:0;border-block:1.5px solid var(--red);background:none;padding:18px 0;resize:none;overflow:hidden;display:block;line-height:1.14;font-size:60px;margin-bottom:14px}
+.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px}@media(max-width:560px){.ctl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><h2>Type something</h2>
+<div class="row" id="fam"><button data-f="serif" aria-pressed="true" style="font-family:var(--serif)">Serif</button><button data-f="sans" aria-pressed="false">Sans</button><button id="ital" aria-pressed="false"><i>Italic</i></button></div>
+<label for="try" style="position:absolute;clip-path:inset(50%)">Your text</label><textarea id="try" rows="1" spellcheck="false" style="margin-top:14px">You owe $1,284.50. Here's why, and here's what to do next.</textarea>
+<div class="ctl"><div><label for="w">Weight <output id="wo">500</output></label><input type="range" id="w" min="300" max="800" value="500"></div><div><label for="z">Size <output id="zo">48</output></label><input type="range" id="z" min="12" max="140" value="48"></div></div></section>
+
+<style>
+.tongues{background:light-dark(#141312,#000);color:#fff}.tongues p{font-size:clamp(27px,5.4vw,58px);line-height:1.16;font-weight:500;margin:0;padding:12px 0;border-top:1px solid #fff5;max-width:none}.tongues small{color:#fffc;margin-top:14px}
+</style>
+<section class="tongues"><h2>The right to be informed</h2>
+<p lang="es">El Derecho de Estar Informado</p><p lang="vi">Quyền Được Cho Biết</p><p lang="ht">Dwa a Enfòmasyon</p><p lang="ru">Право на информированность</p>
+<small>Spanish, Vietnamese, Haitian Creole and Russian, as worded in IRS Publication 1. The serif doesn't have Russian yet. Neither font has Chinese or Korean.</small></section>
+
+<style>
+.glyphs{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));margin-top:14px;border-top:1px solid var(--line);border-left:1px solid var(--line)}.glyphs button{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:27px;line-height:1;padding:0;min-height:54px}
+.big{display:grid;place-items:center;border:1.5px solid var(--red);font-size:clamp(190px,40vw,330px);line-height:1.25;overflow:hidden;position:relative}.big span{position:absolute;left:10px;top:7px;font-size:15px;line-height:1.4;color:var(--red);font-weight:600;font-family:var(--sans)}
+</style>
+<section><h2>Every character</h2>
+<div class="two" style="align-items:start"><div class="big"><span id="gname"></span><div id="gbig"></div></div>
+<div><div class="row" id="gfam" style="margin-bottom:8px"><button data-f="sans" aria-pressed="true">Sans</button><button data-f="serif" aria-pressed="false" style="font-family:var(--serif)">Serif</button></div><div class="row" id="gset"></div><div class="glyphs" id="glyphs"></div></div></div></section>
+
+<style>
+.end{background:var(--stone)}.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1.5px solid var(--ink);border-radius:5px;text-decoration:none;font-weight:600}.end small{color:var(--ink);margin-top:20px}
+</style>
+<section class="end" id="files"><h2>Take the fonts</h2>
+<p>This is version 0.2. Both families were drawn from scratch and spaced by software. The italics are sloped rather than drawn, the serif has no Russian yet, and neither has Chinese or Korean. No license has been chosen. A type designer should go over them before they go on anything real.</p>
+<div class="row" id="dlinks"><a class="btn" href="downloads/IRS-Sans-and-Serif.zip" download>Both families, with a README (zip, 1.9 MB)</a><a class="btn" href="downloads/IRS-notice-before-and-after.pdf">The notice before and after (PDF)</a></div>
+<small>IRS Sans and IRS Serif are concept typefaces. They are not official IRS or Treasury fonts, and this is not an IRS page. The letters, the tests and this write-up were made with Claude, an AI model from Anthropic, in December 2026. The inscription is described by the <a href="https://gsa.gov/real-estate/gsa-properties/visiting-public-buildings/internal-revenue-service-federal-building/whats-inside/history">GSA</a>.</small></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),BOX={"c":{"w":437,"h":536,"c":"MCCCCCCLCCCCCCCLCZ","a":[410,411,315,411,220,411,125,411,125,411,125,411,125,411,125,316,125,221,125,125,125,125,125,125,125,125,220,125,315,125,410,125,425,125,437,113,437,98,437,28,437,12,425,0,410,0,273,0,137,0,0,0,0,0,0,0,0,0,0,179,0,357,0,536,0,536,0,536,0,536,137,536,273,536,410,536,425,536,437,524,437,508,437,438,437,423,425,411,410,411],"b":[414,413,369,438,323,446,246,446,171,446,133,405,133,268,133,268,133,268,133,268,133,131,171,90,246,90,323,90,369,98,414,123,424,129,437,122,437,110,437,37,437,20,427,5,411,2,364,-9,316,-13,246,-13,89,-13,0,61,0,268,0,268,0,268,0,268,0,475,89,550,246,550,316,550,364,545,411,534,427,531,437,516,437,500,437,426,437,414,424,407,414,413],"off":[[312,125,437,411,1,0]]},"n":{"w":463,"h":536,"c":"MLCLCLCLCZMCCCCLCCCCZ","a":[0,28,0,508,0,524,12,536,28,536,98,536,113,536,125,524,125,508,125,28,125,12,113,0,98,0,28,0,12,0,0,12,0,28,63,536,196,536,330,536,463,536,463,536,463,536,463,536,463,367,463,197,463,28,463,12,451,0,436,0,366,0,350,0,338,12,338,28,338,155,338,283,338,411,338,411,338,411,338,411,246,411,154,411,63,411],"b":[0,28,0,508,0,524,12,536,28,536,101,536,116,536,129,524,129,508,129,28,129,12,116,0,101,0,28,0,12,0,0,12,0,28,64,421,120,518,169,550,237,550,381,550,463,475,463,268,463,188,463,108,463,28,463,12,451,0,436,0,362,0,347,0,335,12,335,28,335,108,335,188,335,268,335,405,302,446,237,446,180,446,150,433,123,386],"off":[[125,0,338,125,0,-1]]},"u":{"w":463,"h":536,"c":"MLCLCLCLCZMCCCCLCCCCZ","a":[463,508,463,28,463,12,451,0,436,0,366,0,350,0,338,12,338,28,338,508,338,524,350,536,366,536,436,536,451,536,463,524,463,508,401,0,267,0,134,0,0,0,0,0,0,0,0,0,0,169,0,339,0,508,0,524,12,536,28,536,98,536,113,536,125,524,125,508,125,381,125,253,125,125,125,125,125,125,125,125,217,125,309,125,401,125],"b":[463,508,463,28,463,12,451,0,436,0,362,0,347,0,335,12,335,28,335,508,335,524,347,536,362,536,436,536,451,536,463,524,463,508,400,116,343,18,295,-13,226,-13,82,-13,0,61,0,268,0,348,0,428,0,508,0,524,12,536,28,536,101,536,116,536,129,524,129,508,129,428,129,348,129,268,129,131,161,90,226,90,284,90,314,103,341,150],"off":[[125,411,338,536,0,1]]},"e":{"w":495,"h":536,"c":"MCCCCCCCCLCCCCCCCCCLCZMLCLCLCLCZ","a":[370,250,370,304,370,357,370,411,370,411,370,411,370,411,288,411,207,411,125,411,125,411,125,411,125,411,125,316,125,221,125,125,125,125,125,125,125,125,239,125,353,125,467,125,483,125,495,113,495,98,495,28,495,12,483,0,467,0,312,0,156,0,0,0,0,0,0,0,0,0,0,179,0,357,0,536,0,536,0,536,0,536,165,536,330,536,495,536,495,536,495,536,495,536,495,441,495,345,495,250,495,235,483,222,467,222,398,222,382,222,370,235,370,250,63,250,63,297,63,313,75,325,90,325,405,325,420,325,432,313,432,297,432,250,432,235,420,222,405,222,90,222,75,222,63,235,63,250],"b":[362,245,362,256,362,266,362,277,362,407,324,446,248,446,248,446,248,446,248,446,171,446,133,405,133,268,133,268,133,268,133,268,133,131,174,90,256,90,337,90,386,96,436,117,448,122,461,114,461,101,461,34,461,17,450,3,434,0,383,-10,331,-13,256,-13,93,-13,0,61,0,268,0,268,0,268,0,268,0,475,90,550,248,550,248,550,248,550,248,550,405,550,495,478,495,277,495,266,495,256,495,245,495,233,485,222,472,222,385,222,372,222,362,233,362,245,67,250,67,293,67,309,79,321,94,321,401,321,416,321,429,309,429,293,429,250,429,235,416,222,401,222,94,222,79,222,67,235,67,250],"off":[[370,125,495,222,1,0]]},"a":{"w":457,"h":536,"c":"MCCCCLCCCCCLCZMCCCCCLCCCCCZ","a":[28,536,171,536,314,536,457,536,457,536,457,536,457,536,457,367,457,197,457,28,457,12,445,0,429,0,360,0,344,0,332,12,332,28,332,155,332,283,332,411,332,411,332,411,332,411,230,411,129,411,28,411,12,411,0,423,0,438,0,508,0,524,12,536,28,536,382,210,296,210,211,210,125,210,125,210,125,210,125,210,125,182,125,154,125,125,125,125,125,125,125,125,215,125,305,125,394,125,394,0,263,0,131,0,0,0,0,0,0,0,0,0,0,112,0,224,0,336,0,336,0,336,0,336,127,336,255,336,382,336],"b":[60,536,108,546,157,550,229,550,374,550,457,501,457,366,457,253,457,140,457,28,457,12,445,0,429,0,356,0,341,0,329,12,329,28,329,140,329,253,329,366,329,428,295,446,229,446,152,446,105,440,58,419,46,414,33,423,33,435,33,502,33,519,44,533,60,536,380,227,330,227,279,227,229,227,165,227,133,210,133,154,133,154,133,154,133,154,133,105,154,90,197,90,276,90,313,100,335,135,392,99,340,14,284,-13,197,-13,71,-13,0,31,0,154,0,154,0,154,0,154,0,276,83,320,229,320,279,320,330,320,380,320],"off":[[0,336,125,411,-1,0]]},"s":{"w":429,"h":536,"c":"MCCCCCCCCCCLCCCCCCCCCCCLCZ","a":[401,411,309,411,217,411,125,411,125,411,125,411,125,411,125,385,125,360,125,335,125,335,125,335,125,335,227,335,328,335,429,335,429,335,429,335,429,335,429,223,429,112,429,0,429,0,429,0,429,0,295,0,161,0,28,0,12,0,0,12,0,28,0,98,0,113,12,125,28,125,120,125,211,125,303,125,303,125,303,125,303,125,303,153,303,182,303,210,303,210,303,210,303,210,202,210,101,210,0,210,0,210,0,210,0,210,0,318,0,427,0,536,0,536,0,536,0,536,134,536,267,536,401,536,416,536,429,524,429,508,429,438,429,423,416,411,401,411],"b":[375,425,330,442,286,448,214,448,159,448,132,436,132,394,132,394,132,394,132,394,132,366,161,348,232,322,232,322,232,322,232,322,367,273,429,226,429,144,429,144,429,144,429,144,429,29,349,-12,210,-12,139,-12,91,-8,44,2,28,5,17,20,17,36,17,94,17,107,30,116,42,111,89,94,135,88,210,88,272,88,303,101,303,144,303,144,303,144,303,144,303,175,273,195,196,222,196,222,196,222,196,222,66,270,7,316,7,394,7,394,7,394,7,394,7,507,82,548,214,548,282,548,328,544,374,534,390,531,401,516,401,500,401,442,401,429,387,420,375,425],"off":[[303,335,429,411,1,0],[0,125,125,210,-1,0]]},"3":{"w":502,"h":710,"c":"MCCCCCCLCCCCCCCLCZMCCCCCCLCCCCCCCLCZ","a":[28,710,186,710,344,710,502,710,502,710,502,710,502,710,502,576,502,442,502,307,502,307,502,307,502,307,344,307,186,307,28,307,12,307,0,320,0,335,0,405,0,420,12,433,28,433,144,433,260,433,377,433,377,433,377,433,377,433,377,483,377,534,377,585,377,585,377,585,377,585,260,585,144,585,28,585,12,585,0,597,0,612,0,682,0,698,12,710,28,710,28,433,186,433,344,433,502,433,502,433,502,433,502,433,502,288,502,144,502,0,502,0,502,0,502,0,344,0,186,0,28,0,12,0,0,12,0,28,0,98,0,113,12,125,28,125,144,125,260,125,377,125,377,125,377,125,377,125,377,186,377,247,377,307,377,307,377,307,377,307,260,307,144,307,28,307,12,307,0,320,0,335,0,405,0,420,12,433,28,433],"b":[45,702,98,718,151,723,231,723,388,723,478,673,478,532,478,532,478,532,478,532,478,375,396,319,251,319,222,319,193,319,163,319,148,319,136,331,136,347,136,393,136,409,148,421,163,421,193,421,222,421,251,421,315,421,347,447,347,532,347,532,347,532,347,532,347,590,309,608,231,608,146,608,96,600,44,576,33,571,19,578,19,591,19,665,19,682,30,697,45,702,163,421,193,421,222,421,251,421,411,421,502,363,502,199,502,199,502,199,502,199,502,43,404,-13,231,-13,143,-13,84,-6,26,13,10,19,0,34,0,51,0,125,0,137,13,145,24,140,81,111,137,102,231,102,325,102,372,125,372,199,372,199,372,199,372,199,372,291,332,319,251,319,222,319,193,319,163,319,148,319,136,331,136,347,136,393,136,409,148,421,163,421],"off":[[0,433,125,585,-1,0],[0,125,125,307,-1,0]]},"5":{"w":502,"h":710,"c":"MLCLCLCLCZMLCLCLCLCZMCCCCCCLCCCCCCZ","a":[0,612,0,682,0,698,12,710,28,710,474,710,490,710,502,698,502,682,502,612,502,597,490,585,474,585,28,585,12,585,0,597,0,612,0,398,0,682,0,698,12,710,28,710,98,710,113,710,125,698,125,682,125,398,125,382,113,370,98,370,28,370,12,370,0,382,0,398,0,433,167,433,335,433,502,433,502,433,502,433,502,433,502,288,502,144,502,0,502,0,502,0,502,0,344,0,186,0,28,0,12,0,0,12,0,28,0,98,0,113,12,125,28,125,144,125,260,125,377,125,377,125,377,125,377,125,377,186,377,247,377,307,377,307,377,307,377,307,251,307,126,307,0,307],"b":[34,630,34,682,34,698,47,710,62,710,458,710,473,710,486,698,486,682,486,630,486,615,473,602,458,602,62,602,47,602,34,615,34,630,34,382,34,682,34,698,47,710,62,710,126,710,141,710,154,698,154,682,154,382,154,367,141,355,126,355,62,355,47,355,34,367,34,382,34,403,105,427,166,436,261,436,415,436,502,379,502,219,502,219,502,219,502,219,502,48,404,-13,231,-13,143,-13,84,-6,26,13,10,19,0,34,0,51,0,125,0,137,13,145,24,140,81,111,137,102,231,102,325,102,372,129,372,219,372,219,372,219,372,219,372,297,335,321,261,321,164,321,108,317,34,306],"off":[[377,433,502,585,1,0],[0,125,125,307,-1,0]]},"6":{"w":508,"h":710,"c":"MCCCCCCCCCLCCCCCCCCCCLCZ","a":[481,585,362,585,244,585,125,585,125,585,125,585,125,585,125,432,125,278,125,125,125,125,125,125,125,125,211,125,297,125,383,125,383,125,383,125,383,125,383,181,383,237,383,292,383,292,383,292,383,292,276,292,169,292,63,292,63,418,211,418,360,418,508,418,508,418,508,418,508,418,508,278,508,139,508,0,508,0,508,0,508,0,339,0,169,0,0,0,0,0,0,0,0,0,0,237,0,473,0,710,0,710,0,710,0,710,160,710,320,710,481,710,496,710,508,698,508,682,508,612,508,597,496,585,481,585],"b":[435,576,392,600,348,608,275,608,178,608,130,548,130,352,130,314,130,277,130,239,130,134,171,102,254,102,254,102,254,102,254,102,337,102,378,131,378,226,378,226,378,226,378,226,378,313,340,339,264,339,162,339,118,331,96,303,35,351,96,429,160,455,264,455,420,455,508,394,508,226,508,226,508,226,508,226,508,50,416,-13,254,-13,254,-13,254,-13,254,-13,92,-13,0,53,0,239,0,277,0,314,0,352,0,625,100,723,275,723,343,723,389,717,433,702,449,696,458,680,458,663,458,589,458,577,445,570,435,576],"off":[[383,418,508,585,1,0]]},"9":{"w":508,"h":710,"c":"MCCCCCCCCCLCCCCCCCCCCLCZ","a":[28,125,146,125,265,125,383,125,383,125,383,125,383,125,383,278,383,432,383,585,383,585,383,585,383,585,297,585,211,585,125,585,125,585,125,585,125,585,125,529,125,473,125,418,125,418,125,418,125,418,232,418,339,418,446,418,446,292,297,292,149,292,0,292,0,292,0,292,0,292,0,432,0,571,0,710,0,710,0,710,0,710,169,710,339,710,508,710,508,710,508,710,508,710,508,473,508,237,508,0,508,0,508,0,508,0,348,0,188,0,28,0,12,0,0,12,0,28,0,98,0,113,12,125,28,125],"b":[73,134,117,110,161,102,234,102,330,102,378,162,378,358,378,396,378,433,378,471,378,576,337,608,254,608,254,608,254,608,254,608,171,608,130,579,130,484,130,484,130,484,130,484,130,397,168,371,244,371,346,371,391,379,413,407,474,359,413,281,348,255,244,255,89,255,0,316,0,484,0,484,0,484,0,484,0,660,92,723,254,723,254,723,254,723,254,723,416,723,508,657,508,471,508,433,508,396,508,358,508,85,409,-13,234,-13,166,-13,120,-7,76,8,60,14,50,30,50,47,50,121,50,133,63,140,73,134],"off":[[0,125,125,292,-1,0]]},"2":{"w":497,"h":710,"c":"MCCCCCCLCCCCCCCLCZMLCLLCLCZ","a":[28,710,184,710,340,710,497,710,497,710,497,710,497,710,497,576,497,442,497,307,497,307,497,307,497,307,373,307,249,307,125,307,125,226,125,144,125,63,0,63,0,186,0,309,0,433,124,433,248,433,371,433,371,433,371,433,371,433,371,483,371,534,371,585,371,585,371,585,371,585,257,585,142,585,28,585,12,585,0,597,0,612,0,682,0,698,12,710,28,710,0,28,0,98,0,113,12,125,28,125,497,125,497,28,497,12,484,0,469,0,28,0,12,0,0,12,0,28],"b":[43,699,98,717,154,723,238,723,395,723,484,669,484,516,484,516,484,516,484,516,484,426,439,358,305,229,305,229,305,229,305,229,258,183,193,155,155,101,0,101,59,185,148,244,222,315,222,315,222,315,222,315,324,414,354,457,354,516,354,516,354,516,354,516,354,587,316,608,238,608,148,608,95,599,41,569,30,563,17,570,17,582,17,662,17,679,27,694,43,699,0,28,0,82,0,97,12,109,28,109,497,109,497,28,497,12,484,0,469,0,28,0,12,0,0,12,0,28],"off":[[0,433,125,585,-1,0],[371,125,497,307,1,0]]}},still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const press=(box,b)=>box.querySelectorAll('button[aria-pressed]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+// the box that opens
+const say={c:'c: one side off',n:'n: the floor out',u:'u: the lid off',e:'e: one side off',a:'a: one side off',s:'s: two sides off',2:'2: two sides off',3:'3: two sides off',5:'5: two sides off',6:'6: one side off',9:'9: one side off'};
+let cur='c',k=1,raf=0,auto=0;
+const draw=()=>{const v=BOX[cur];let i=0,d='';for(const c of v.c){if(c==='Z'){d+='Z';continue}const n=c==='C'?6:2;d+=c;for(let j=0;j<n;j++,i++)d+=(v.a[i]+(v.b[i]-v.a[i])*k).toFixed(1)+' '}
+$('ink').setAttribute('d',d);$('off').innerHTML=v.off.map(o=>`<rect x="${o[0]}" y="${o[1]}" width="${o[2]-o[0]}" height="${o[3]-o[1]}" transform="translate(${o[4]*150*k} ${o[5]*150*k})"/>`).join('')};
+const go=(to,ms,wait=0)=>{cancelAnimationFrame(raf);if(still){k=to;draw();return}const from=k,t0=performance.now()+wait;const f=t=>{const x=Math.min(1,Math.max(0,(t-t0)/ms)),e=x<.5?4*x**3:1-((-2*x+2)**3)/2;k=from+(to-from)*e;draw();if(x<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
+const show=(ch,open=true)=>{cur=ch;const v=BOX[ch],p=230;$('fig').setAttribute('viewBox',`${-p} ${-v.h-p} ${v.w+2*p} ${v.h+2*p}`);k=0;draw();$('note').textContent=say[ch];$('fig').setAttribute('aria-label','A form box opened into '+ch);press($('keys'),$('k'+ch));$('shut').textContent='Shut it';go(open?1:0,850,260)};
+$('keys').innerHTML=Object.keys(say).sort((a,b)=>'cnueas23569'.indexOf(a)-'cnueas23569'.indexOf(b)).map(c=>`<button id="k${c}" aria-pressed="${c==='c'}">${c}</button>`).join('')+'<button id="shut">Shut it</button>';
+$('keys').onclick=e=>{const b=e.target.closest('button');if(!b)return;clearInterval(auto);auto=0;if(b.id==='shut'){const o=b.textContent==='Shut it';b.textContent=o?'Open it':'Shut it';go(o?0:1,600)}else show(b.textContent)};
+if(!still){const list=['n','u','e','a','s','3','5','6','9','c'];let i=0,seen=false;const eye=new IntersectionObserver(r=>{seen=r[0].isIntersecting},{threshold:.4});eye.observe($('fig'));auto=setInterval(()=>{if(seen&&auto)show(list[i++%list.length])},2600)}
+// the copier. Each copy adds the same blur and the same specks to both fonts, then prints pure black or white at 200 dots an inch.
+const W=150,H=30,S=4,FF=['Helvetica,"Helvetica Neue",Arial,sans-serif','"IRS Sans"'];let gen=0,amt='$86,953.80',seed=1,ink=[];const rnd=()=>{seed=seed*16807%2147483647;return seed/2147483647};
+const cv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+const type=(x,i,s)=>{x.fillStyle='#fff';x.fillRect(0,0,x.canvas.width,x.canvas.height);x.fillStyle='#141312';x.font=22*s+'px '+FF[i];x.fillText(amt,3*s,22.5*s)};
+const blur=(a,w,h,sg)=>{const r=Math.ceil(sg*2.6),k=[];let t=0;for(let j=-r;j<=r;j++){const v=Math.exp(-j*j/(2*sg*sg));k.push(v);t+=v}const pass=(A,dx,dy)=>{const o=new Float32Array(w*h);for(let y=0;y<h;y++)for(let x=0;x<w;x++){let v=0;for(let j=-r;j<=r;j++){const X=x+dx*j,Y=y+dy*j;if(X>=0&&Y>=0&&X<w&&Y<h)v+=k[j+r]*A[Y*w+X]}o[y*w+x]=v/t}return o};return pass(pass(a,1,0),0,1)};
+const start=()=>{gen=0;ink=[0,1].map(i=>{const c=$('c'+i);c.width=W*6;c.height=H*6;type(c.getContext('2d'),i,6);const o=cv(W*S,H*S).getContext('2d',{willReadFrequently:true});type(o,i,S);const p=o.getImageData(0,0,W*S,H*S).data;return Float32Array.from({length:W*S*H*S},(_,j)=>1-p[j*4]/255)});$('gen').textContent='Original'};
+const copy=()=>{gen++;const sg=.5*Math.sqrt(gen)*S;[0,1].forEach(i=>{seed=gen*7919+31;const fx=Math.floor(rnd()*S),fy=Math.floor(rnd()*S),b=blur(ink[i],W*S,H*S,sg),c=$('c'+i),g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.fillStyle='#141312';
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){let v=0;for(let q=0;q<S*S;q++){const X=x*S+q%S+fx,Y=y*S+(q/S|0)+fy;if(X<W*S&&Y<H*S)v+=b[Y*W*S+X]}v=v/(S*S)+(rnd()+rnd()-1)*.13;if(v>.36)g.fillRect(x*6,y*6,6.4,6.4)}});$('gen').textContent='Copy '+gen};
+{const g=cv(1,1).getContext('2d');g.font='100px '+FF[0];$('helv').textContent=Math.abs(g.measureText('$86,953.80').width-500.4)<1.5?'Helvetica / Arial':'Your device\u2019s sans (it has no Helvetica)'}
+$('copy').onclick=copy;$('reset').onclick=()=>{const d=()=>'3568923'[Math.random()*7|0];amt='$'+d()+d()+','+d()+d()+d()+'.'+d()+d();start()};
+Promise.all([document.fonts.load('22px "IRS Sans"'),document.fonts.ready]).then(()=>{start();for(let i=0;i<6;i++)copy()}).catch(start);
+// numbers
+$('tw').oninput=e=>{$('tot').style.fontWeight=e.target.value;$('two').textContent=e.target.value};
+$('codes').onclick=e=>{const on=$('pairs').classList.toggle('ss01');e.currentTarget.setAttribute('aria-pressed',on)};
+// the notice, before and after: the pictures swap in place so only the letters change
+const CAP={before:'Before: a Helvetica stand-in. Helvetica is the IRS\u2019s primary typeface today.',serif:'After: words in IRS Serif, numbers and labels in IRS Sans.',sans:'After: everything in IRS Sans.'},PARTS=['head','bill','todo'];let nm='before',dm='';
+const DMG={'':'','-copy':' Shown after one simulated bad photocopy, the same one for all three.','-fax':' Shown after one simulated fax at standard resolution, the same one for all three.','-phone':' Shown as a simulated phone photo, the same one for all three.'};
+const U=p=>(self.__files||{})[p]||p;      // the one-file copy of this page carries its pictures inside it
+const pic=(m,c,x)=>`notice/${m}-${c}${x}.${x==='-phone'?'jpg':'png'}`;
+const shot=()=>{for(const c of PARTS)$('s-'+c).src=U(pic(nm,c,dm));$('s-page').src=U(`notice/${nm}-page.png`);$('cap').textContent=CAP[nm]+DMG[dm]};
+$('modes').onclick=e=>{const b=e.target.closest('button');if(!b)return;nm=b.dataset.m;press($('modes'),b);shot()};
+$('dmg').onclick=e=>{const b=e.target.closest('button');if(!b)return;dm=b.dataset.d;press($('dmg'),b);shot()};
+addEventListener('load',()=>{if(!self.__files)for(const m in CAP)for(const c of PARTS)for(const x in DMG)new Image().src=pic(m,c,x)});
+// version 0.1 beside version 0.2
+$('ver').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('ver'),b);$('vshow').classList.toggle('old',b.dataset.v==='old')};
+// tester
+const fit=()=>{const t=$('try');t.style.height='auto';t.style.height=t.scrollHeight+'px'};
+const F={serif:'var(--serif)',sans:'var(--sans)'};let tf='serif';
+const paint=()=>{const t=$('try');t.style.fontFamily=F[tf];t.style.fontWeight=$('w').value;t.style.fontSize=$('z').value+'px';$('wo').textContent=$('w').value;$('zo').textContent=$('z').value;fit()};
+$('fam').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='ital'){const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$('try').style.fontStyle=on?'italic':'normal'}else{tf=b.dataset.f;$('fam').querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b))}paint()};
+$('w').oninput=$('z').oninput=paint;$('try').oninput=fit;addEventListener('resize',fit);document.fonts.ready.then(paint);paint();
+// characters
+const A=s=>[...s],SETS={Letters:A('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz&'),'Figures and money':A('0123456789$€£¥¢%‰#+−×÷=<>≤≥≠≈½⅓¼¾⅛⅜¹²³⁄°'),'Form parts':A('☐☑☒✓✗■□○◉●▶▲▼←→↑↓↗§¶†‡•'),Punctuation:A('.,:;!?¡¿…·\'"‘’“”„‹›«»-–—_()[]{}/\\|@*~^©®™ªº'),Accents:A('ÁÀÂÄÃÅĀĂĄÆÇĆČĎĐÉÈÊËĒĖĘĚĞÍÌÎÏĪĮİŁÑŃŇÓÒÔÖÕŌŐØŒŔŘŚŞŠȘŤȚÚÙÛÜŪŮŰŲẂÝŸŹŻŽÐÞẞáàâäãåāăąæçćčďđéèêëēėęěğíìîïīįıłñńňóòôöõōőøœŕřśşšșťțúùûüūůűųẃýÿźżžðþß'),Vietnamese:A('ẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹơư'),Russian:A('АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя')};
+let gs='Letters',gf='sans';
+const pick=c=>{$('gbig').textContent=c;$('gbig').style.fontFamily=F[gf];$('gname').textContent='U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')};
+const grid=()=>{if(gf==='serif'&&gs==='Russian')gs='Letters';$('gset').innerHTML='';for(const n in SETS){if(gf==='serif'&&n==='Russian')continue;const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',n===gs);b.onclick=()=>{gs=n;grid()};$('gset').append(b)}
+$('glyphs').style.fontFamily=F[gf];$('glyphs').replaceChildren(...SETS[gs].map(c=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>pick(c);return b}));pick(SETS[gs][{Letters:17,'Figures and money':5,'Form parts':1}[gs]||0])};
+$('gfam').onclick=e=>{const b=e.target.closest('button');if(b){gf=b.dataset.f;press($('gfam'),b);grid()}};grid();
+}
+</script>
+</body></html>
